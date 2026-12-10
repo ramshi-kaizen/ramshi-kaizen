@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/api/section/solar-orbits?username=ramshi-kaizen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F348234792%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="ramshi-kaizen's languages as planets" />
 </picture></a>
 
-<sub>I am the sun; my languages are the planets and my projects their moons.</sub>
+<sub>I am the sun; my languages are the planets and my projects their moons.</sub> 
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-about?username=ramshi-kaizen&mode=light&v=2026-11-11" />
